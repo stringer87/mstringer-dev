@@ -41,7 +41,7 @@ function Skills(props) {
                   <div className="skill-grid">
                     {category.items.map((item) => (
                       <div key={item.title} className="skill-item">
-                        <img src={item.icon} alt={item.title} />
+                        {item.icon && <img src={item.icon} alt="" />}
                         <span>{item.title}</span>
                       </div>
                     ))}

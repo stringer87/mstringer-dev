@@ -1,63 +1,69 @@
 {
-    "intro": "I love to learn new things and experiment with new technologies.\nThese are some of the major languages, technologies, tools and platforms I have worked with:",
-    "skills": [{
-     
-            "title": "Languages & Databases",
-            "items" : [
-     
-                {
-                    "icon": "images/skills/java.png",
-                    "title": "Java"
-                },
-                {
-                    "icon": "images/skills/php.png",
-                    "title": "PHP"
-                },
-                {
-                    "icon": "images/skills/js.png",
-                    "title": "JavaScript"
-                },
-                {
-                    "icon": "images/skills/python.png",
-                    "title": "Python"
-                },
-                {
-                    "icon": "images/skills/mysql.png",
-                    "title": "MySQL"
-                }
-        ]},
+  "skills": [
+    {
+      "title": "Web & Mobile",
+      "items": [
         {
-            "title": "Frameworks & Technologies",
-            "items" : [
-                {
-                    "icon": "images/skills/android_new.png",
-                    "title": "Android"
-                },
-                {
-                    "icon": "images/skills/react.png",
-                    "title": "React"
-                },
-                {
-                    "icon": "images/skills/nodejs.png",
-                    "title": "Nodejs"
-                }
-            ]
+          "title": "React",
+          "icon": "/images/skills/react.png"
         },
         {
-            "title" : "Tools & Platforms",
-            "items": [
-                {
-                    "icon": "images/skills/android-studio.png",
-                    "title": "Android Studio"
-                },
-                {
-                    "icon": "images/skills/git.png",
-                    "title": "Git"
-                },
-                {
-                    "icon": "images/skills/docker.png",
-                    "title": "Docker"
-                }
-            ]
+          "title": "React Native",
+          "icon": "/images/skills/react-native.png"
+        },
+        {
+          "title": "HTML",
+          "icon": "/images/skills/html.png"
+        },
+        {
+          "title": "CSS",
+          "icon": "/images/skills/css.png"
+        }
+      ]
+    },
+    {
+      "title": "Languages & Databases",
+      "items": [
+        {
+          "title": "TypeScript",
+          "icon": "/images/skills/typescript.png"
+        },
+        {
+          "title": "JavaScript",
+          "icon": "/images/skills/js.png"
+        },
+        {
+          "title": "Python",
+          "icon": "/images/skills/python.png"
+        },
+        {
+          "title": "SQL"
+        },
+        {
+          "title": "PostgreSQL"
+        },
+        {
+          "title": "SQLite"
+        }
+      ]
+    },
+    {
+      "title": "Tools & Systems",
+      "items": [
+        {
+          "title": "Git",
+          "icon": "/images/skills/git.png"
+        },
+        {
+          "title": "Linux"
+        },
+        {
+          "title": "Windows Server"
+        },
+        {
+          "title": "Computer Networking"
+        }
+      ]
     }
-]}
+  ]
+}

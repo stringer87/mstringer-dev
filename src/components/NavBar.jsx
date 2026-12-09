@@ -63,7 +63,7 @@ const NavBar = () => {
             <img
               src={data?.logo?.source}
               className="d-inline-block align-top"
-              alt="main logo"
+              alt="Michael Stringer, home"
               style={
                 data?.logo?.height && data?.logo?.width
                   ? { height: data?.logo?.height, width: data?.logo?.width }
