@@ -1,20 +1,12 @@
 {
-    "social": [
-        {
-            "network" : "linkedin",
-            "href": "https://linkedin.com/"
-        },
-        {
-            "network" : "github",
-            "href": "https://github.com/mayankagarwal09"
-        },
-        {
-            "network" : "leetcode",
-            "href": "https://leetcode.com/"
-        },
-        {
-            "network" : "email",
-            "href": "mailto:test@test.com"
-        }
-    ]
+  "social": [
+    {
+      "network": "github",
+      "href": "https://github.com/stringer87"
+    },
+    {
+      "network": "linkedin",
+      "href": "https://www.linkedin.com/in/stringer87/"
+    }
+  ]
 }

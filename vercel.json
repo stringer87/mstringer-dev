@@ -1,0 +1,11 @@
+{
+  "framework": "vite",
+  "outputDirectory": "build",
+  "rewrites": [
+    { "source": "/about", "destination": "/index.html" },
+    { "source": "/education", "destination": "/index.html" },
+    { "source": "/experience", "destination": "/index.html" },
+    { "source": "/projects", "destination": "/index.html" },
+    { "source": "/skills", "destination": "/index.html" }
+  ]
+}

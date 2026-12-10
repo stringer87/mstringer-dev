@@ -1,5 +1,9 @@
 {
-    "name": "Your Name",
-    "roles": ["a Developer", "a Freelancer"],
-    "status": "Open to building cool things"
+  "name": "Michael Stringer",
+  "roles": [
+    "a computer science student",
+    "a U.S. Air Force veteran"
+  ],
+  "status": "Open to software engineering internships",
+  "tagline": "I build web and mobile projects and enjoy the work behind them: designing data models, making apps work offline, and troubleshooting when things break."
 }
