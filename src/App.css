@@ -95,7 +95,7 @@
 }
 
 .btn-accent {
-  background: var(--gradient);
+  background: linear-gradient(#101b3938, #101b3938), var(--gradient);
   color: #fff;
   border: none;
   box-shadow: var(--shadow-sm);

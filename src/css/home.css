@@ -33,7 +33,7 @@
   height: 22rem;
   right: -8rem;
   top: -8rem;
-  background: radial-gradient(closest-side, var(--accent-soft), transparent);
+  background: radial-gradient(closest-side, #2546b84a, transparent);
   pointer-events: none;
 }
 

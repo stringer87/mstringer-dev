@@ -11,14 +11,15 @@ const GlobalStyles = createGlobalStyle`
     --text: ${({ theme }) => theme.color};
     --text-muted: ${({ theme }) => theme.textMuted};
     --accent: ${({ theme }) => theme.accentColor};
-    --accent-2: ${({ theme }) => theme.accentColor2};
     --accent-soft: ${({ theme }) => theme.accentSoft};
     --surface: ${({ theme }) => theme.cardBackground};
     --surface-2: ${({ theme }) => theme.cardFooterBackground};
     --border: ${({ theme }) => theme.cardBorderColor};
     --navbar-bg: ${({ theme }) => theme.navbarBackground};
     --timeline-line: ${({ theme }) => theme.timelineLineColor};
-    --gradient: linear-gradient(135deg, var(--accent), var(--accent-2));
+    --royal-blue: #4169e1;
+    --light-royal-blue: #547cf0;
+    --gradient: radial-gradient(ellipse farthest-corner at center, var(--royal-blue) 68%, var(--light-royal-blue) 93%);
 
     /* Elevation */
     --shadow-sm: ${({ theme }) => theme.shadowSm};

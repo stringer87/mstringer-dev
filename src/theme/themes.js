@@ -1,16 +1,13 @@
-// Bento, dark-first palette: a neutral page/surface ramp + a single indigo
-// accent (with a violet partner used only for gradients). Existing keys are
-// preserved so every component keeps working; values are retuned for the look.
+// Neutral surfaces with an all-royal-blue accent palette.
 
 export const lightTheme = {
   background: '#f4f4f6',
   color: '#18181b',
   textMuted: '#52525b',
-  accentColor: '#4f46e5',
-  accentColor2: '#7c3aed',
-  accentSoft: 'rgba(79, 70, 229, 0.12)',
-  glow1: 'rgba(79, 70, 229, 0.10)',
-  glow2: 'rgba(124, 58, 237, 0.08)',
+  accentColor: '#2546b8',
+  accentSoft: 'rgba(37, 70, 184, 0.12)',
+  glow1: 'rgba(37, 70, 184, 0.10)',
+  glow2: 'rgba(84, 124, 240, 0.08)',
   chronoTheme: {
     cardBgColor: '#ffffff',
     cardForeColor: '#18181b',
@@ -37,11 +34,10 @@ export const darkTheme = {
   background: '#09090b',
   color: '#f4f4f5',
   textMuted: '#a1a1aa',
-  accentColor: '#818cf8',
-  accentColor2: '#c084fc',
-  accentSoft: 'rgba(129, 140, 248, 0.14)',
-  glow1: 'rgba(99, 102, 241, 0.18)',
-  glow2: 'rgba(168, 85, 247, 0.12)',
+  accentColor: '#89a5ff',
+  accentSoft: 'rgba(65, 105, 225, 0.14)',
+  glow1: 'rgba(37, 70, 184, 0.23)',
+  glow2: 'rgba(84, 124, 240, 0.12)',
   chronoTheme: {
     cardBgColor: '#141417',
     cardForeColor: '#f4f4f5',
