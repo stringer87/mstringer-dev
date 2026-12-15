@@ -25,6 +25,16 @@
         "React Native",
         "SQLite"
       ]
+    },
+    {
+      "title": "BudgetBuddy",
+      "bodyText": "I built the React dashboard and a month-filtered transactions endpoint for a team budgeting app. The dashboard brings upcoming bills and recent transactions into one view. The app uses Electron for the desktop shell, Express for the API, and SQLite for local storage.",
+      "tags": [
+        "React",
+        "Electron",
+        "Express",
+        "SQLite"
+      ]
     }
   ]
 }
