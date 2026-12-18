@@ -37,13 +37,16 @@
           "icon": "/images/skills/python.png"
         },
         {
-          "title": "SQL"
+          "title": "SQL",
+          "icon": "/images/skills/sql.svg"
         },
         {
-          "title": "PostgreSQL"
+          "title": "PostgreSQL",
+          "icon": "/images/skills/postgresql.svg"
         },
         {
-          "title": "SQLite"
+          "title": "SQLite",
+          "icon": "/images/skills/sqlite.svg"
         }
       ]
     },
@@ -55,13 +58,16 @@
           "icon": "/images/skills/git.png"
         },
         {
-          "title": "Linux"
+          "title": "Linux",
+          "icon": "/images/skills/linux.png"
         },
         {
-          "title": "Windows Server"
+          "title": "Windows Server",
+          "icon": "/images/skills/windows-server.svg"
         },
         {
-          "title": "Computer Networking"
+          "title": "Computer Networking",
+          "icon": "/images/skills/networking.svg"
         }
       ]
     }
